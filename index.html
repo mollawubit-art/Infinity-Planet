@@ -7,11 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-    <div class="logo"
-     Infinity planet
-</div>
-    <nav>
+
+<header class="main-header">
+    <div class="logo">
+        <a href="#home">Infinity Planet<span>.</span></a>
+    </div>
+
+    <nav class="main-nav">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
@@ -19,75 +21,232 @@
         <a href="#contact">Contact</a>
     </nav>
 </header>
-<section id="home">
-    <h2>Welcome To Infinity Planet</h2>
-    <p>
-        Beautiful Artificial Flowers For Every Occasion
-    </p>
-    <a href="#gallery" class="shop-btn">Shop Now</a>
-    <a href="#about" class="learn-btn">Learn More</a>
-  <a href="https://t.me/InfinityPlanet"
-   class="telegram-btn"
-   target="_blank">
-    📩 Order on Telegram
-</a>
-</section>
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="hero-subtitle">WELCOME TO INFINITY PLANET</p>
 
-<section id="about">
+        <h1>
+            Bring Beauty Into
+            <span>Every Moment</span>
+        </h1>
 
-    <h2>About Us</h2>
-    <p>
-        Infinity Planet provides beautiful artificial flowers
-        for weddings, homes, offices and special events.
-        We always deliver quality products with affordable prices.
-    </p>
-</section>
-<section id="services">
-    <h2>Our Services</h2>
-    <div class="service-box">
+        <p class="hero-description">
+            Discover beautiful artificial flowers
+            for weddings, homes and special occasions.
+        </p>
 
-        <h3>Artificial Flowers</h3>
-        <p>
-            Premium artificial flowers.
-        </p>
-    </div>
-    <div class="service-box">
-        <h3>Wedding Decoration</h3>
-        <p>
-            Beautiful wedding flower decoration.
-        </p>
-    </div>
-    <div class="service-box">
-        <h3>Home Decoration</h3>
-        <p>
-            Modern home decoration.
-        </p>
+        <div class="hero-buttons">
+            <a href="#gallery" class="shop-btn">Explore Our Flowers</a>
+            <a href="https://t.me/InfinityPlanet"
+               class="telegram-btn"
+               target="_blank"
+               rel="noopener noreferrer">
+                Order on Telegram
+            </a>
+        </div>
     </div>
 </section>
+
 <section class="stats">
     <div class="stat-box">
         <h2 id="customerCount">0</h2>
         <p>Happy Customers</p>
     </div>
 </section>
-<section id="gallery">
-    <h2>Our Gallery</h2>
-    <div class="gallery-container">
-        <img src="images/flower1.jpg" alt="flower1">
+<section id="about" class="about-section">
 
-        <img src="images/flower2.jpg" alt="flower2">
+    <div class="about-container">
 
-        <img src="images/flower3.jpg" alt="flower3">
+        <div class="about-content">
 
-        <img src="images/flower4.jpg" alt="flower4">
+            <p class="section-subtitle">ABOUT US</p>
 
-        <img src="images/flower5.jpg" alt="flower5">
+            <h2>Welcome to Infinity Planet</h2>
 
-        <img src="images/flower6.jpg" alt="flower6">
+            <p>
+                At Infinity Planet, we believe beautiful flowers
+                make every moment special. We offer beautiful
+                artificial flowers for weddings, homes and
+                special occasions.
+            </p>
+
+            <p>
+                Our goal is to bring lasting beauty and elegance
+                to your special spaces with artificial flowers
+                that you can enjoy every day.
+            </p>
+
+            <a href="#gallery" class="shop-btn">
+                Explore Our Collection
+            </a>
+
+        </div>
+
+        <div class="about-image">
+            <img src="images/flower1.jpg"
+                 alt="Beautiful artificial flower arrangement">
+        </div>
+
     </div>
-</div>
+
 </section>
-<section id="contact">
+<section id="services" class="services-section">
+
+    <p class="section-subtitle">WHAT WE OFFER</p>
+
+    <h2>Our Services</h2>
+
+    <p class="services-description">
+        Beautiful floral solutions for every special moment.
+    </p>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <h3>Artificial Flowers</h3>
+            <p>
+                Beautiful artificial flowers to brighten
+                your home and special spaces.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Wedding Decoration</h3>
+            <p>
+                Elegant floral decorations to make
+                your wedding memorable.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Home Decoration</h3>
+            <p>
+                Add lasting beauty and elegance
+                to your home with our flowers.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+    <p class="section-subtitle">OUR COLLECTION</p>
+    <h2>Our Beautiful Flowers</h2>
+    <p class="gallery-description">
+        Discover beautiful artificial flowers for every special moment.
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="images/flower1.jpg" alt="Artificial Flower 1">
+            <h3>Elegant Flower</h3>
+            <p>Beautiful flowers for your home.</p>
+            <p class="product-price">Price: Contact Us</p>
+        <a href="https://t.me/InfinityPlanet?text=Hello%2C%20I%20am%20interested%20in%20the%20Elegant%20Flower."
+   class="order-btn"
+   target="_blank">
+   Order on Telegram
+</a>
+</div>
+
+       <div class="gallery-item">
+    <img src="images/flower2.jpg" alt="Artificial Flower 2">
+    <h3>Classic Flower</h3>
+    <p>A lovely choice for special occasions.</p>
+    <p class="product-price">Price: Contact Us</p>
+    <a href="https://t.me/InfinityPlanet?text=Hello%2C%20I%20am%20interested%20in%20the%20Classic%20Flower."
+   class="order-btn"
+   target="_blank">
+   Order on Telegram
+</a>
+</div>
+        <div class="gallery-item">
+            <img src="images/flower3.jpg" alt="Artificial Flower 3">
+            <h3>Decorative Flower</h3>
+            <p>Add beauty to your decoration.</p>
+            <p class="product-price">Price: Contact Us</p>
+           <a href="https://t.me/InfinityPlanet?text=Hello%2C%20I%20am%20interested%20in%20the%20Decorative%20Flower."
+   class="order-btn"
+   target="_blank">
+   Order on Telegram
+</a>
+</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/flower4.jpg" alt="Artificial Flower 4">
+            <h3>Premium Flower</h3>
+            <p>Beautiful decoration for every space.</p>
+            <p class="product-price">Price: Contact Us</p>
+            <a href="https://t.me/InfinityPlanet?text=Hello%2C%20I%20am%20interested%20in%20the%20Premium%20Flower."
+   class="order-btn"
+   target="_blank">
+   Order on Telegram
+</a>
+</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/flower5.jpg" alt="Artificial Flower 5">
+            <h3>Special Flower</h3>
+            <p>Make every occasion memorable.</p>
+            <p class="product-price">Price: Contact Us</p>
+            <a href="https://t.me/InfinityPlanet?text=Hello%2C%20I%20am%20interested%20in%20the%20Special%20Flower."
+   class="order-btn"
+   target="_blank">
+   Order on Telegram
+</a>
+</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/flower6.jpg" alt="Artificial Flower 6">
+            <h3>Luxury Flower</h3>
+            <p>Bring elegance into your home.</p>
+            <p class="product-price">Price: Contact Us</p>
+            <a href="https://t.me/InfinityPlanet?text=Hello%2C%20I%20am%20interested%20in%20the%20Luxury%20Flower."
+   class="order-btn"
+   target="_blank">
+   Order on Telegram
+</a>
+       
+</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="how-to-order">
+
+    <p class="section-subtitle">SIMPLE AND EASY</p>
+
+    <h2>How to Order</h2>
+
+    <p>Ordering your favorite flowers is easy!</p>
+
+    <div class="order-steps">
+
+        <div class="step-box">
+            <h3>1. Choose Your Flower</h3>
+            <p>Explore our collection and choose your favorite flower.</p>
+        </div>
+
+        <div class="step-box">
+            <h3>2. Click Order</h3>
+            <p>Click the Order on Telegram button.</p>
+        </div>
+
+        <div class="step-box">
+            <h3>3. Contact Us</h3>
+            <p>Send your message on Telegram and we will assist you.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<setion id="contact">
 
     <h2>Contact Us</h2>
 
@@ -131,17 +290,11 @@
 </footer>
    <button id="topBtn" onclick="topFunction()">⬆️ Back to Top</button>
  <div id="lightbox" class="lightbox">
-
-<div id="lightbox" class="lightbox">
-
     <span class="close">&times;</span>
-
     <span class="prev">&#10094;</span>
-
     <img id="lightbox-img" src="" alt="Large Image">
-
     <span class="next">&#10095;</span>
-</div>
-<script src="script.js"></script>
+ </div>
+<script src="script.js" defer></script>
 </body>
 </html>

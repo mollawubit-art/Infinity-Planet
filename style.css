@@ -102,24 +102,59 @@ button:hover {
 }
 
 /* Gallery */
+.gallery-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: #333;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.gallery-description {
+    margin-bottom: 30px;
+    color: #555;
+}
+
 .gallery-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
 }
 
 .gallery-container img {
-    width: 250px;
-    height: 250px;
+    width: 100%;
+    height: 240px;
     object-fit: cover;
-    border-radius: 15px;
+    border-radius: 12px;
     cursor: pointer;
     transition: transform 0.3s ease;
 }
 
 .gallery-container img:hover {
-    transform: scale(1.08);
+    transform: scale(1.04);
+}
+
+.gallery-item h3 {
+    color: #333;
+    margin: 12px 0 6px;
+}
+
+.gallery-item p {
+    color: #666;
+    font-size: 14px;
 }
 
 /* Contact */
@@ -342,7 +377,7 @@ footer {
 }
 
 /* Responsive Design */
-@media (max-width: 768px) {
+@media (max-width: 768px) }
 
     section {
         padding: 30px 15px;
@@ -380,7 +415,6 @@ footer {
         max-width: 90%;
         max-height: 80%;
     }
-    (Update Telegram order button)
 }
 
 .shop-btn {
@@ -488,10 +522,6 @@ footer {
 .close:hover {
     opacity: 0.7;
 }
-
-/* Responsive Design */
-@media (max-width: 768px) {
-
     section {
         padding: 30px 15px;
     }
@@ -543,4 +573,399 @@ footer {
 
 .telegram-btn:hover {
     transform: scale(1.05);
+}
+
+/* Professional Hero Section */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #ffe4f2,
+        #fff7fb
+    );
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero-subtitle {
+    color: #d63384;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: #333;
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #d63384;
+}
+
+.hero-description {
+    color: #555;
+    font-size: 19px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-buttons a {
+    margin: 0;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.hero-buttons .shop-btn {
+    background-color: #d63384;
+    color: white;
+}
+
+.hero-buttons .telegram-btn {
+    background-color: #0088cc;
+    color: white;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+}
+
+/* Mobile Hero Design */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 420px;
+        padding: 60px 18px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+/* Professional Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .logo a {
+    text-decoration: none;
+    color: #333;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.main-header .logo span {
+    color: #d63384;
+}
+
+.main-nav {
+    display: flex;
+    gap: 25px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: #d63384;
+}
+
+/* Mobile Header */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 12px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+    }
+}
+
+/* Professional Services Section */
+.services-section {
+    padding: 80px 7%;
+    background-color: #fff7fb;
+    text-align: center;
+}
+
+.services-section h2 {
+    color: #333;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.services-section .section-subtitle {
+    color: #d63384;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.services-description {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.service-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.15);
+}
+
+.service-card h3 {
+    color: #d63384;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Mobile Services */
+@media (max-width: 768px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services-section h2 {
+        font-size: 30px;
+    }
+}
+/* Professional About Section */
+
+.about-section {
+    padding: 90px 7%;
+    background-color: #ffffff;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.about-content .section-subtitle {
+    color: #d63384;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-content h2 {
+    color: #333;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+.about-content .shop-btn {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Mobile About Section */
+
+@media (max-width: 768px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+}
+/* Equal Gallery Image Sizes */
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+/* Center Contact Heading and Description */
+#contact > h2,
+#contact > p {
+    text-align: center;
+}
+/* Order Button */
+.order-btn {
+    display: inline-block;
+    background: #229ED9;
+    color: white;
+    padding: 10px 18px;
+    margin-top: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.order-btn:hover {
+    background: #1479AA;
+    transform: translateY(-2px);
+}
+/* Product Price */
+.product-price {
+    color: #e91e63;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+/* How to Order Section */
+.how-to-order {
+    padding: 60px 20px;
+    text-align: center;
+    background: #fff0f6;
+}
+
+.how-to-order h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.order-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.step-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.step-box h3 {
+    color: #e91e63;
+    margin-bottom: 12px;
+}
+
+.step-box p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* How to Order - Mobile Design */
+@media screen and (max-width: 768px) {
+
+    .order-steps {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .how-to-order h2 {
+        font-size: 26px;
+    }
+
+    .step-box {
+        padding: 20px;
+    }
+
 }
